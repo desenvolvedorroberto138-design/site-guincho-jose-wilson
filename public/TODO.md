@@ -1,0 +1,7 @@
+- [x] Add hamburger menu button to header for mobile
+- [x] Update navigation menu to include Home and Sobre links
+- [x] Make navigation menu toggleable on mobile
+- [x] Add JavaScript for menu toggle functionality
+- [x] Add Sobre section to the page
+- [x] Add id to hero section for Home link
+- [x] Test the menu and links

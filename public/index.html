@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Guincho Particular 24h - Assistência Veicular | Reboque 24 Horas São Paulo</title>
+  <meta name="description"
+    content="Serviço de guincho 24 horas em São Paulo. Reboque de carros, motos e utilitários. Atendimento rápido e seguro. Ligue: (11) 97784-7862">
+  <meta name="keywords"
+    content="guincho, reboque, guincho 24h, assistência veicular, guincho são paulo, reboque moto, guincho carro, socorro 24h">
+  <meta name="author" content="J-W Guincho">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="pt-BR">
+  <meta name="geo.region" content="BR-SP">
+  <meta name="geo.placename" content="São Paulo">
+  <meta name="geo.position" content="-23.4292299,-46.4349968">
+  <meta name="ICBM" content="-23.4292299,-46.4349968">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://josewilsonguincho.web.app/">
+  <meta property="og:title" content="Guincho Particular 24h - Assistência Veicular">
+  <meta property="og:description"
+    content="Serviço de guincho 24 horas em São Paulo. Reboque de carros, motos e utilitários. Atendimento rápido e seguro.">
+    <meta name="google-site-verification" content="uXXhGA-ALZ2TDUyIh8VZcsFJEdVFRtR1JSVLRXiC9Fo" />
+  <meta property="og:image"
+    content="https://josewilsonguincho.web.app/assets/images/logo/social/banner_card_wilson.jpg">
+  <meta property="og:image:secure_url"
+    content="https://josewilsonguincho.web.app/assets/images/logo/social/banner_card_wilson.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="J-W Guincho">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://josewilsonguincho.web.app/">
+  <meta property="twitter:title" content="Guincho Particular 24h - Assistência Veicular">
+  <meta property="twitter:description"
+    content="Serviço de guincho 24 horas em São Paulo. Reboque de carros, motos e utilitários. Atendimento rápido e seguro.">
+  <meta property="twitter:image"
+    content="https://josewilsonguincho.web.app/assets/images/logo/social/banner_card_wilson.jpg">
+
+  <link rel="icon" href="assets/images/logo/faivcon_track.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/logo/faivcon_track.png">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS (animações ao rolar) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<!-- Feather Icons -->
+<script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+<!-- Anime.js -->
+<script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+
+<style>
+  /* Fix for CSS parsing error with ::host selector */
+  html {
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+      0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  .emergency-btn {
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+    }
+
+    50% {
+      transform: scale(1.05);
+    }
+
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  /* WhatsApp flutuante responsivo */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    z-index: 50;
+  }
+
+  @media (max-width: 640px) {
+    .whatsapp-float {
+      bottom: 12px;
+      right: 12px;
+    }
+  }
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="hero-gradient text-white p-6 relative">
+    <div class="container mx-auto flex justify-between items-center">
+
+      <!-- Logo + 24h -->
+      <div class="flex items-center space-x-3">
+        <img src="assets/images/logo/social/logo_onejoshe.png" alt="J-W Guincho Logo" class="h-32 w-auto">
+
+        <h1 class="text-5xl font-extrabold animate-pulse" style="color: #2b8ddd;">
+          24h
+        </h1>
+      </div>
+
+
+      <!-- Botão menu mobile -->
+      <button id="menu-toggle" class="md:hidden text-[#2b8ddd]" aria-label="Abrir menu">
+        <i data-feather="menu" class="w-6 h-6"></i>
+      </button>
+
+      <!-- Navegação -->
+      <nav id="nav-menu"
+        class="hidden md:flex flex-col md:flex-row absolute md:relative top-full md:top-auto left-0 md:left-auto w-full md:w-auto bg-white md:bg-transparent p-4 md:p-0 z-[1000] transition-all duration-300">
+        <div class="flex flex-col items-center md:flex-row space-y-4 md:space-y-0 md:space-x-6">
+          <a href="#home" class="block text-[#2b8ddd] text-center px-3 py-1 border border-transparent rounded-md
+       hover:border-[#2b8ddd] focus:border-[#2b8ddd] active:border-[#2b8ddd] transition-all duration-300">Home</a>
+          <a href="#sobre" class="block text-[#2b8ddd] text-center px-3 py-1 border border-transparent rounded-md
+       hover:border-[#2b8ddd] focus:border-[#2b8ddd] active:border-[#2b8ddd] transition-all duration-300">Sobre</a>
+          <a href="#servicos" class="block text-[#2b8ddd] text-center px-3 py-1 border border-transparent rounded-md
+       hover:border-[#2b8ddd] focus:border-[#2b8ddd] active:border-[#2b8ddd] transition-all duration-300">Serviços</a>
+          <a href="#depoimentos"
+            class="block text-[#2b8ddd] text-center px-3 py-1 border border-transparent rounded-md
+       hover:border-[#2b8ddd] focus:border-[#2b8ddd] active:border-[#2b8ddd] transition-all duration-300">Depoimentos</a>
+          <a href="#contato" class="block text-[#2b8ddd] text-center px-3 py-1 border border-transparent rounded-md
+       hover:border-[#2b8ddd] focus:border-[#2b8ddd] active:border-[#2b8ddd] transition-all duration-300">Contato</a>
+        </div>
+      </nav>
+
+
+    </div>
+  </header>
+
+
+  <!-- Hero -->
+<section id="home" class="hero-gradient text-white py-20 text-center relative overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <div class="hero-slide h-full w-full bg-cover bg-center bg-[url('assets/images/logo/social/guincho01.jpg')]"></div>
+    <div class="hero-slide h-full w-full bg-cover bg-center bg-[url('assets/images/logo/social/guinchoo2.jpg')]"></div>
+    <div class="hero-slide h-full w-full bg-cover bg-center bg-[url('assets/images/logo/social/guincho03.jpg')]"></div>
+    <div class="hero-slide h-full w-full bg-cover bg-center bg-[url('assets/images/logo/social/guincho04.jpg')]"></div>
+  </div>
+
+  <div class="relative z-10 mt-60 lg:mt-96">
+    <h1 class="text-4xl font-bold mb-4" data-aos="fade-up">
+      Guincho 24h em São Paulo, Suzano, Guarulhos, Grande SP e Litoral
+    </h1>
+    <p class="text-lg mb-6" data-aos="fade-up" data-aos-delay="100">
+      Atendimento rápido e confiável com <strong>guincho 24 horas</strong> para carros, motos e utilitários.
+      Atuamos em <strong>Suzano</strong>, <strong>Guarulhos</strong>, toda a <strong>Grande São Paulo</strong>
+      e também no <strong>Litoral Paulista</strong>. Ligue agora e tenha assistência imediata!
+    </p>
+    <a href="https://wa.me/5511977847862?text=Ol%C3%A1!%20preciso%20do%20seu%20servi%C3%A7o"
+       rel="noopener noreferrer"
+       class="bg-green-500 px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition emergency-btn shadow-md hover:shadow-lg"
+       data-aos="fade-up" data-aos-delay="200">
+       Solicitar Guincho 24h
+    </a>
+  </div>
+</section>
+
+<!-- Áreas de Atendimento -->
+<section id="atendimento" class="py-16 bg-gray-100">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-12 text-gray-800" data-aos="fade-up">
+      Áreas de Atendimento - Guincho 24h
+    </h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Suzano -->
+      <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up">
+        <h3 class="text-xl font-semibold mb-3 text-green-600">Guincho em Suzano</h3>
+        <p class="text-gray-600 mb-4">
+          Atendimento rápido e seguro com <strong>guincho 24h em Suzano</strong>. 
+          Reboque de carros, motos e utilitários em toda a região.
+        </p>
+        <a href="https://wa.me/5511977847862?text=Ol%C3%A1!%20Preciso%20de%20guincho%20em%20Suzano"
+           class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition shadow-md">
+           Solicitar Guincho
+        </a>
+      </div>
+
+      <!-- Guarulhos -->
+      <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-xl font-semibold mb-3 text-green-600">Guincho em Guarulhos</h3>
+        <p class="text-gray-600 mb-4">
+          Precisa de <strong>guincho em Guarulhos</strong>? Atendemos 24 horas com rapidez, 
+          segurança e preços acessíveis.
+        </p>
+        <a href="https://wa.me/5511977847862?text=Ol%C3%A1!%20Preciso%20de%20guincho%20em%20Guarulhos"
+           class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition shadow-md">
+           Solicitar Guincho
+        </a>
+      </div>
+
+      <!-- Grande São Paulo -->
+      <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-xl font-semibold mb-3 text-green-600">Guincho na Grande São Paulo</h3>
+        <p class="text-gray-600 mb-4">
+          Socorro 24 horas em toda a <strong>Grande São Paulo</strong>. 
+          Reboque de carros, motos e utilitários com rapidez e confiança.
+        </p>
+        <a href="https://wa.me/5511977847862?text=Ol%C3%A1!%20Preciso%20de%20guincho%20na%20Grande%20São%20Paulo"
+           class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition shadow-md">
+           Solicitar Guincho
+        </a>
+      </div>
+
+      <!-- Litoral Paulista -->
+      <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+        <h3 class="text-xl font-semibold mb-3 text-green-600">Guincho no Litoral Paulista</h3>
+        <p class="text-gray-600 mb-4">
+          Atendimento emergencial com <strong>guincho no Litoral</strong>. 
+          Reboque de veículos leves e utilitários em toda a região litorânea.
+        </p>
+        <a href="https://wa.me/5511977847862?text=Ol%C3%A1!%20Preciso%20de%20guincho%20no%20Litoral"
+           class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition shadow-md">
+           Solicitar Guincho
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <script>
+    document.getElementById('toggleSobre').addEventListener('click', function () {
+      const content = document.getElementById('sobreContent');
+      if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        this.textContent = 'Saiba Menos';
+      } else {
+        content.classList.add('hidden');
+        this.textContent = 'Saiba Mais';
+      }
+    });
+  </script>
+
+  <style>
+    @keyframes slide {
+
+      0%,
+      33% {
+        opacity: 1;
+      }
+
+      66%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .animate-slide {
+      animation: slide 6s infinite;
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation-fill-mode: forwards;
+    }
+
+    .animate-slide.delay-2000 {
+      animation-delay: 2s;
+    }
+
+    .animate-slide.delay-4000 {
+      animation-delay: 4s;
+    }
+
+    @keyframes hero-slide {
+
+      0%,
+      25% {
+        opacity: 1;
+      }
+
+      75%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .hero-slide {
+      animation: hero-slide 8s infinite;
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      animation-fill-mode: forwards;
+    }
+
+    .hero-slide:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .hero-slide:nth-child(2) {
+      animation-delay: 2s;
+    }
+
+    .hero-slide:nth-child(3) {
+      animation-delay: 4s;
+    }
+
+    .hero-slide:nth-child(4) {
+      animation-delay: 6s;
+    }
+  </style>
+
+<!-- Serviços -->
+<section id="servicos" class="py-16 container mx-auto px-6">
+  <h3 class="text-3xl font-bold text-center mb-10">Nossos Serviços</h3>
+  <div class="grid md:grid-cols-3 gap-8">
+
+    <!-- Card Reboques -->
+<div class="service-card bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up">
+  <i data-feather="truck" class="w-12 h-12 text-blue-600 mb-4"></i>
+  <h4 class="font-bold text-xl mb-2">Reboques</h4>
+  <p>Reboque de carros utilitários, motocicletas e veículos pequenos com segurança e agilidade.</p>
+
+  <!-- Galeria de Fotos dentro do card -->
+  <div class="carousel relative overflow-hidden rounded-xl shadow mt-4">
+    <div class="carousel-inner flex transition-transform duration-500 h-64 md:h-80">
+      <img src="assets/images/logo/social/servico_carrao.jpg" alt="Reboque 1" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_civic.jpg" alt="Reboque 2" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_doblo.jpg" alt="Reboque 3" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_doblo2.jpg" alt="Reboque 4" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_ecosport.jpg" alt="Reboque 5" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_hr.jpg" alt="Reboque 6" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_moto01.jpg" alt="Reboque 7" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_moto02.jpg" alt="Reboque 8" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_ranger.jpg" alt="Reboque 9" class="w-full flex-shrink-0 rounded-xl object-cover">
+      <img src="assets/images/logo/social/servico_toro.jpg" alt="Reboque 10" class="w-full flex-shrink-0 rounded-xl object-cover">
+    </div>
+
+    <!-- Botões necessários para o JS funcionar -->
+    <button class="prev absolute left-2 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white px-3 py-2 rounded-full text-lg">‹</button>
+    <button class="next absolute right-2 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white px-3 py-2 rounded-full text-lg">›</button>
+  </div>
+</div>
+
+
+    <!-- Card 24 Horas -->
+    <div class="service-card bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+      <i data-feather="clock" class="w-12 h-12 text-blue-600 mb-4"></i>
+      <h4 class="font-bold text-xl mb-2">24 Horas</h4>
+      <p>Funcionamos sem parar, inclusive feriados, prontos para atender emergências com qualquer tipo de veículo.</p>
+      <img src="assets/images/logo/social/19487.jpg" alt="Atendimento 24 Horas" class="w-full rounded-xl mt-4 object-cover h-64 md:h-80">
+    </div>
+
+    <!-- Card Segurança Total -->
+    <div class="service-card bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+      <i data-feather="shield" class="w-12 h-12 text-blue-600 mb-4"></i>
+      <h4 class="font-bold text-xl mb-2">Segurança Total</h4>
+      <p>Serviço individual de reboque para motos, utilitários e veículos pequenos, com segurança e rapidez.</p>
+      <img src="assets/images/logo/social/selo_securety.jpg" alt="Segurança Total" class="w-full rounded-xl mt-4 object-cover h-64 md:h-80">
+    </div>
+
+  </div> <!-- fecha grid -->
+</section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="bg-gray-100 py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-10">O que dizem nossos clientes</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Depoimento 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up">
+          <div class="flex items-center space-x-4">
+            <img src="assets/images/logo/social/user1.png" alt="Cliente 1" class="w-16 h-16 rounded-full shadow-lg">
+            <div>
+              <p class="font-semibold">Maria Souza</p>
+              <p class="text-sm text-gray-500">Empresária</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">O atendimento foi rápido e eficiente, me senti muito segura!</p>
+        </div>
+
+        <!-- Depoimento 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-center space-x-4">
+            <img src="assets/images/logo/social/user2.jpg" alt="Cliente 2" class="w-16 h-16 rounded-full shadow-lg">
+            <div>
+              <p class="font-semibold">Dyonatas Oliveira</p>
+              <p class="text-sm text-gray-500">Motorista</p>
+            </div>
+          </div>
+          <p class="mt-4 text-gray-700">Agendei com ele para pegar meu Cronos e chegou no horário combinado, recomendo
+            demais!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 container mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-4">Entre em contato</h3>
+    <p class="mb-6">Estamos prontos para ajudar 24 horas por dia.</p>
+    <a href="https://wa.me/5511977847862?text=ol%C3%A1!%20preciso%20do%20seu%20servi%C3%A7o"
+      class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition">Ligar Agora</a>
+  </section>
+
+  <!-- Coverage Area -->
+  <section id="coverage" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-gray-800" data-aos="fade-up">
+        Área de Cobertura
+      </h2>
+
+      <div class="flex justify-center" data-aos="fade-up">
+        <ul class="space-y-3 text-gray-600 text-left">
+          <li class="flex items-center">
+            <i data-feather="map-pin" class="w-5 h-5 mr-3 text-blue-600 flex-shrink-0"></i>
+            <span>Guarulhos e região</span>
+          </li>
+          <li class="flex items-center">
+            <i data-feather="map-pin" class="w-5 h-5 mr-3 text-blue-600 flex-shrink-0"></i>
+            <span>São Paulo</span>
+          </li>
+          <li class="flex items-center">
+            <i data-feather="map-pin" class="w-5 h-5 mr-3 text-blue-600 flex-shrink-0"></i>
+            <span>Grande São Paulo</span>
+          </li>
+          <li class="flex items-center">
+            <i data-feather="map-pin" class="w-5 h-5 mr-3 text-blue-600 flex-shrink-0"></i>
+            <span>Litoral e interior</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-6 text-center text-gray-600" data-aos="fade-up">
+        <p>Onde houver estrada, estaremos prontos para atendê-los.</p>
+      </div>
+
+      <div class="mt-12 text-center" data-aos="fade-up">
+        <a href="https://wa.me/5511977847862?text=ol%C3%A1!%20preciso%20do%20seu%20servi%C3%A7o"
+          class="inline-flex items-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-medium transition">
+          <i data-feather="phone" class="mr-2"></i> Consultar Cobertura
+        </a>
+      </div>
+    </div>
+  </section>
+
+    <!-- Seção “Sobre” com máscara -->
+    <section id="sobre" class="relative py-16 overflow-hidden mt-12">
+      <!-- Máscara preta semitransparente -->
+      <div class="absolute inset-0 bg-black bg-opacity-60 z-0"></div>
+
+      <div class="relative z-10 max-w-3xl mx-auto text-center text-white">
+        <h3 class="text-3xl font-bold mb-10">Sobre Empresa</h3>
+        <button id="toggleSobre"
+          class="mb-6 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition z-20">Saiba Mais</button>
+        <div id="sobreContent" class="hidden">
+          <p class="mb-4">A J-W Guincho nasceu da paixão de José Wilson por carros e motos, e do desejo de oferecer um
+            serviço de transporte veicular que unisse agilidade, segurança e confiança. Mesmo sendo uma empresa jovem, a
+            J-W já se destaca pelo compromisso com a qualidade e o respeito a cada cliente atendido.</p>
+          <p class="mb-6">Especializada no transporte de motocicletas e veículos utilitários, a J-W Guincho atua em
+            diferentes situações: panes, acidentes, transporte para oficinas e muito mais. Com equipamentos preparados e
+            atenção aos detalhes, cada chamado é tratado com seriedade e profissionalismo.</p>
+          <p>Nosso objetivo é ser referência em serviços de guincho na região, construindo uma reputação sólida com base
+            em atendimento humano, eficiência e confiança. Na J-W Guincho, seu veículo está em boas mãos — sempre.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+  <!-- WhatsApp Flutuante -->
+  <a href="https://wa.me/5511977847862?text=ol%C3%A1!%20preciso%20do%20seu%20servi%C3%A7o" target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float bg-green-500 p-4 rounded-full shadow-lg hover:bg-green-600 transition">
+    <img src="assets/images/logo/icone_zap.png" alt="WhatsApp" class="w-6 h-6" />
+  </a>
+
+  <!-- Footer -->
+  <footer class="hero-gradient text-white py-12 relative">
+    <!-- Máscara preta semitransparente -->
+    <div class="absolute inset-0 bg-black bg-opacity-60 z-0"></div>
+
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="grid md:grid-cols-3 gap-8 items-center">
+        <!-- Logo Section -->
+        <div class="text-center md:text-left">
+          <div class="mb-4">
+            <div class="w-16 h-16 bg-white rounded-full mx-auto md:mx-0 flex items-center justify-center">
+              <i data-feather="truck" class="w-8 h-8 text-blue-600"></i>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold">J-W Guincho</h3>
+          <p class="text-blue-100 mt-2">Serviços de guincho 24 horas</p>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="text-center">
+          <h4 class="text-lg font-semibold mb-4">Entre em Contato</h4>
+          <div class="space-y-3">
+            <div class="flex items-center justify-center space-x-3">
+              <i data-feather="phone" class="w-5 h-5 text-green-400"></i>
+              <a href="tel:+55119778478" class="hover:text-green-400 transition">+55 11 97784-7862</a>
+            </div>
+            <div class="flex items-center justify-center space-x-3">
+              <i data-feather="mail" class="w-5 h-5 text-green-400"></i>
+              <a href="mailto:contato@jwguincho.com" class="hover:text-green-400 transition">Josewilson@outlook.ie</a>
+            </div>
+          </div>
+        </div>
+
+<!-- Copyright -->
+<div class="text-center md:text-right">
+  <p class="text-blue-100">&copy; 2025 J-W Guincho. Todos os direitos reservados.</p>
+  <p class="text-blue-200 text-sm mt-2">
+    Especialistas em reboque de motos, utilitários e carros pequenos
+  </p>
+  <p class="text-blue-300 text-xs mt-2">
+    Imagem: 
+    <a href="http://www.freepik.com" target="_blank" rel="noopener noreferrer" class="hover:underline">
+      Designed by starline / Freepik
+    </a>
+  </p>
+  <p class="text-blue-400 text-xs mt-2">
+    Desenvolvido por 
+    <span class="relative group cursor-pointer">
+      Roberto Aparecido
+      <!-- Número aparece só no hover -->
+      <span class="absolute bottom-full mb-1 left-1/2 -translate-x-1/2 px-2 py-1 text-white text-xs bg-blue-600 rounded hidden group-hover:block">
+        11 97739-0464
+      </span>
+    </span>
+  </p>
+</div>
+
+
+  
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" aria-label="Voltar ao topo"
+    class="fixed bottom-6 left-6 bg-blue-600 text-white p-2 rounded-full shadow-lg hover:bg-blue-700 transition z-50">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+      stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+<!-- Scripts -->
+<script>
+  AOS.init();
+  feather.replace();
+
+  // Menu responsivo (se existir)
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        targetElement.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Toggle menu hamburguer
+  document.getElementById('menu-toggle').addEventListener('click', function () {
+    const navMenu = document.getElementById('nav-menu');
+    navMenu.classList.toggle('hidden');
+  });
+
+  // Close menu when clicking a link (mobile)
+  document.querySelectorAll('#nav-menu a').forEach(link => {
+    link.addEventListener('click', function () {
+      const navMenu = document.getElementById('nav-menu');
+      if (!navMenu.classList.contains('hidden')) {
+        navMenu.classList.add('hidden');
+      }
+    });
+  });
+
+  // Scroll to Top Button functionality
+  const scrollTopBtn = document.getElementById('scrollTopBtn');
+  window.addEventListener('scroll', function () {
+    if (window.pageYOffset > 300) {
+      scrollTopBtn.classList.remove('opacity-0', 'invisible');
+      scrollTopBtn.classList.add('opacity-100', 'visible');
+    } else {
+      scrollTopBtn.classList.remove('opacity-100', 'visible');
+      scrollTopBtn.classList.add('opacity-0', 'invisible');
+    }
+  });
+  scrollTopBtn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  scrollTopBtn.classList.add('opacity-0', 'invisible');
+
+  // Toggle sobre
+  document.getElementById('toggleSobre').addEventListener('click', function () {
+    const content = document.getElementById('sobreContent');
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      this.textContent = 'Saiba Menos';
+    } else {
+      content.classList.add('hidden');
+      this.textContent = 'Saiba Mais';
+    }
+  });
+
+  // ===============================
+  // Carrossel de fotos do card Reboques
+  // ===============================
+  const carouselCard = document.querySelector('#servicos .service-card:first-child');
+  if (carouselCard) {
+    const carouselInner = carouselCard.querySelector('.carousel-inner');
+    const prevBtn = carouselCard.querySelector('.prev');
+    const nextBtn = carouselCard.querySelector('.next');
+    let index = 0;
+    const total = carouselInner.children.length;
+
+    const updateCarousel = () => {
+      const width = carouselInner.clientWidth;
+      carouselInner.style.transform = `translateX(${-index * width}px)`;
+    };
+
+    // Botões de navegação
+    nextBtn.addEventListener('click', () => {
+      index = (index + 1) % total;
+      updateCarousel();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      index = (index - 1 + total) % total;
+      updateCarousel();
+    });
+
+    // ======= Carrossel automático =======
+    setInterval(() => {
+      index = (index + 1) % total;
+      updateCarousel();
+    }, 3000); // muda a cada 3 segundos
+
+    window.addEventListener('resize', updateCarousel);
+  }
+</script>
+
+
+</body>
+
+</html>
